@@ -1,0 +1,42 @@
+{
+    "name": "cegep-maps",
+    "version": "1.4.9",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint",
+        "test": "jest"
+    },
+    "dependencies": {
+        "@emotion/react": "*",
+        "@emotion/styled": "*",
+        "@mui/icons-material": "*",
+        "@mui/material": "*",
+        "@react-spring/web": "*",
+        "next": "*",
+        "react": "*",
+        "react-dom": "*",
+        "react-draggable": "*",
+        "ts-node": "*"
+    },
+    "devDependencies": {
+        "@types/istanbul-lib-coverage": "*",
+        "@types/jest": "*",
+        "@types/node": "*",
+        "@types/react": "*",
+        "@types/react-dom": "*",
+        "@typescript-eslint/eslint-plugin": "*",
+        "@typescript-eslint/parser": "*",
+        "autoprefixer": "*",
+        "daisyui": "*",
+        "eslint": "*",
+        "eslint-config-next": "*",
+        "jest": "*",
+        "postcss": "*",
+        "tailwindcss": "*",
+        "ts-jest": "*",
+        "typescript": "*"
+    }
+}
